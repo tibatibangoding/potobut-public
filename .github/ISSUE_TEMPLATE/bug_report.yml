@@ -24,9 +24,7 @@ body:
     id: steps
     attributes:
       label: Langkah untuk mengulang masalah
-      placeholder: "1. Buka...
-2. Pilih...
-3. Lihat..."
+      placeholder: "Jelaskan langkah-langkah untuk mengulang masalah."
     validations:
       required: true
   - type: textarea
