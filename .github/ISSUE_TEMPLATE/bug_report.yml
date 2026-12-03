@@ -1,0 +1,48 @@
+name: Laporan bug
+description: Laporkan masalah yang ditemukan saat menggunakan PotoBut.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Laporan ini publik. Jangan sertakan foto pribadi, kata sandi, token, atau data pribadi lainnya. Cari laporan serupa sebelum mengirim."
+  - type: input
+    id: device
+    attributes:
+      label: Perangkat dan sistem operasi
+      placeholder: "Contoh: iPhone 13, iOS 18"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser dan versi
+      placeholder: "Contoh: Safari 18"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah untuk mengulang masalah
+      placeholder: "1. Buka...
+2. Pilih...
+3. Lihat..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Hasil yang diharapkan
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Hasil yang terjadi
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Informasi tambahan
+      description: Jangan sertakan foto pribadi, kredensial, atau data pribadi.
